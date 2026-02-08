@@ -1,1 +1,111 @@
-/* your code here */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+footer{
+  background:#000;
+  width:100%;
+  color:#fff;
+}
+footer .content{
+  max-width:1250px;
+  margin:auto;
+  padding:30px 40px 40px;
+}
+footer .top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:30px;
+}
+.logo-details .logo_name{
+  font-size:30px;
+  font-weight:bold;
+}
+.media-icons a{
+  height:40px;
+  width:40px;
+  margin:0 5px;
+  border-radius:50%;
+  text-align:center;
+  line-height:40px;
+  color:#fff;
+  font-size:18px;
+  background:#333;
+  transition:0.3s;
+}
+.media-icons a:hover{
+  background:#1da1f2;
+}
+.link-boxes{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+.link-boxes .box{
+  width:calc(100% / 4 - 10px);
+}
+.link-boxes .box .link_name{
+  font-size:18px;
+  font-weight:500;
+  margin-bottom:10px;
+  position:relative;
+}
+.link-boxes .box li{
+  list-style:none;
+  margin:6px 0;
+}
+.link-boxes .box li a{
+  color:#ccc;
+  text-decoration:none;
+  transition:0.3s;
+}
+.link-boxes .box li a:hover{
+  color:#fff;
+}
+.bottom-details{
+  width:100%;
+  background:#222;
+}
+.bottom-details .bottom_text{
+  max-width:1250px;
+  margin:auto;
+  padding:15px 40px;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  color:#ccc;
+}
+.bottom-details a{
+  color:#ccc;
+  text-decoration:none;
+}
+.bottom-details a:hover{
+  text-decoration:underline;
+}
+@media(max-width:900px){
+  .link-boxes .box{
+    width:calc(100% / 2 - 10px);
+    margin-bottom:20px;
+  }
+}
+@media(max-width:600px){
+  footer .top{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+  .media-icons{
+    margin-top:15px;
+  }
+  .link-boxes .box{
+    width:100%;
+  }
+  .bottom-details .bottom_text{
+    flex-direction:column;
+    gap:10px;
+    text-align:center;
+  }
+}
+
